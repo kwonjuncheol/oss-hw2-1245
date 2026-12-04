@@ -1,3 +1,3 @@
 project: oss-hw2-1245
 owner: juncheol
-status: main-juncheol
+status: merged-1245 by juncheol
